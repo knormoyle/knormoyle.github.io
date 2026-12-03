@@ -1,17 +1,17 @@
-10m 10
-12m 1
-15m 5
-17m 16
-20m 28
-30m 1
+10m 12
+12m 7
+15m 2
+17m 14
+20m 29
+30m 2
 
 unique trackers (some identification may be wrong):
 ab5ss 1
-ad6z_u4b 2
+ad6z_u4b 4
 ag6ns 1
 kc3lbr_u4b 1
 qrplabs_u4b 3
-sa6bss_u4b 10
-traquito_u4b 26
-wb8elk 2
-zachtek 15
+sa6bss_u4b 15
+traquito_u4b 23
+wb8elk 4
+zachtek 14
