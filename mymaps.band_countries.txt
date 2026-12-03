@@ -1,4 +1,4 @@
-Last updated: 2026-12-03_06:15 (utc)
+Last updated: 2026-12-03_16:06 (utc)
 Thanks to all the picoballoonists and wspr rx spotters worldwide
 Thanks to wsprlive and wsprnet maintainers: https://wspr.live https://wsprnet.org
 Thanks to Andy for wsprtv multi-protocol flight viewer https://wsprtv.com
@@ -14,7 +14,7 @@ google chrome or microsoft edge: <ctrl> + F5
 12m 7
 15m 2
 17m 14
-20m 29
+20m 30
 30m 2
 
 unique trackers (some identification may be wrong):
@@ -24,25 +24,27 @@ ag6ns 1
 kc3lbr_u4b 1
 qrplabs_u4b 3
 sa6bss_u4b 15
-traquito_u4b 23
+traquito_u4b 22
 wb8elk 4
-zachtek 14
+zachtek 16
 
-17 countries tx'ed from
-Afghanistan
+19 countries tx'ed from
 Algeria
 Angola
 Canada
 China
-India
 Iran_(Islamic_Republic_of)
 Japan
 Mauritania
 Mexico
 Mongolia
-Morocco
 None
+Saudi_Arabia
+Senegal
 Spain
-Tunisia
+Syrian_Arab_Republic
+Thailand
 Turkey
+Turks_and_Caicos_Islands
+United_Kingdom_of_Great_Britain_and_Northern_Ireland
 United_States_of_America
