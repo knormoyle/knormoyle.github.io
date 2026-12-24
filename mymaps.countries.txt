@@ -1,14 +1,18 @@
-13 countries tx'ed from
-Algeria
+17 countries tx'ed from
+Bulgaria
 Canada
-France
-India
-Iraq
+Greece
+Iran_(Islamic_Republic_of)
+Libya
+Mauritania
 None
-Pakistan
-Russian_Federation
-Turkey
-United_Kingdom_of_Great_Britain_and_Northern_Ireland
+Peru
+Portugal
+Saudi_Arabia
+South_Africa
+Spain
+Sudan
+Turkmenistan
+United_Arab_Emirates
 United_States_of_America
-Uzbekistan
 Western_Sahara
