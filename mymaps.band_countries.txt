@@ -1,4 +1,4 @@
-Last updated: 2026-12-24_03:05 (utc)
+Last updated: 2026-12-24_04:02 (utc)
 Thanks to all the picoballoonists and wspr rx spotters worldwide
 Thanks to wsprlive and wsprnet maintainers: https://wspr.live https://wsprnet.org
 Thanks to Andy for wsprtv multi-protocol flight viewer https://wsprtv.com
@@ -10,11 +10,11 @@ maintainer: Kevin AD6Z (Feedback: can find my email at qrz.com)
 You can hard refresh your browser in case the following text data is stale in browser cache.
 google chrome or microsoft edge: <ctrl> + F5
 
-10m 10
+10m 11
 12m 4
-15m 5
+15m 6
 17m 13
-20m 26
+20m 25
 30m 1
 
 unique trackers (some identification may be wrong):
@@ -26,12 +26,14 @@ sa6bss_u4b 13
 sp2roc 1
 sp6mpl 1
 traquito_u4b 23
+wb8elk 1
 zachtek 14
 
-17 countries tx'ed from
+18 countries tx'ed from
 Bulgaria
 Canada
 Greece
+India
 Iran_(Islamic_Republic_of)
 Libya
 Mauritania
